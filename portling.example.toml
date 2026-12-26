@@ -1,0 +1,15 @@
+[workspace]
+name = "demo-local-stack"
+
+[services.api]
+name = "Mock API"
+cmd = "python -m http.server 8080 --bind 127.0.0.1"
+port = 8080
+ready_check = "http://localhost:8080/"
+
+[services.web]
+name = "Mock Frontend"
+cmd = "python -m http.server 3000 --bind 127.0.0.1"
+port = 3000
+depends_on = ["api"]
+ready_check = "tcp"

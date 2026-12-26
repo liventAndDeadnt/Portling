@@ -1,0 +1,13 @@
+[package]
+name = "portling-cli"
+version.workspace = true
+edition.workspace = true
+license.workspace = true
+description = "Companion CLI and local MCP stdio server for Portling"
+
+[[bin]]
+name = "portling-cli"
+path = "src/main.rs"
+
+[dependencies]
+portling-core = { path = "../portling-core" }
