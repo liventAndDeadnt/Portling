@@ -10,6 +10,10 @@
 
 Portling sits in the Windows system tray and opens a fast flyout or an expandable split-view desktop window to inspect listening TCP ports, supervise local services with Windows Job Objects and ConPTY live logs, orchestrate declarative `portling.toml` team workspaces behind a mandatory SHA-256 trust gate, diagnose WinNAT excluded port reservations, safely terminate process trees, and expose a companion CLI and local MCP server without Electron or WebView2 overhead.
 
+<p align="center">
+  <img src="assets/demo.gif" width="840" alt="Portling desktop demo showing compact flyout, search filter, expanded split-view, SHA-256 workspace trust gate, and live ConPTY logs" />
+</p>
+
 ## Why Portling?
 
 Measured on Windows 11 x64 (`v1.0.0` release build with LTO and strip):
